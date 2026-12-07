@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Watchlist due-diligence report — LongTail Scout</title>
+<style>
+:root{--bg:#07110d;--panel:#0e1d16;--panel2:#12271d;--text:#edf7f0;--muted:#a9c2b2;--line:#244434;--accent:#35d07f;--warn:#f4c95d;--bad:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top left,#123524,transparent 42rem),var(--bg);color:var(--text);font:16px/1.55 Inter,ui-sans-serif,system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:40px 20px 64px}header{margin-bottom:24px}h1{font-size:clamp(2rem,5vw,4rem);line-height:1;margin:.2rem 0}h2{margin:0}h2 span{color:var(--muted)}h3{margin:24px 0 8px}
+.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.14em;text-transform:uppercase}.muted,small,code{color:var(--muted)}code{word-break:break-all}
+.panel,.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:22px;margin:18px 0;box-shadow:0 18px 50px #0006}
+.card-head{display:flex;justify-content:space-between;gap:20px;align-items:start}.score{min-width:132px;text-align:right}.score strong{font-size:3rem;line-height:1}.score span{display:block;color:var(--muted);font-size:.85rem}
+.score.good strong{color:var(--accent)}.score.warn strong{color:var(--warn)}.score.elevated strong{color:#ff9f43}.score.bad strong{color:var(--bad)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:20px}.metrics div{background:#08130e;border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0}
+.metrics span{display:block;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}.metrics strong{display:block;overflow-wrap:anywhere}
+.deductions span{display:block;color:var(--muted)}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line)}th{color:var(--muted)}
+a{color:var(--accent)}footer{color:var(--muted);margin-top:28px}@media(max-width:640px){.card-head{display:block}.score{text-align:left;margin-top:14px}}
+</style></head><body><main>
+<header><div class="eyebrow">LongTail Scout</div><h1>Watchlist due-diligence report</h1>
+<p class="muted">Generated 2026-12-07T02:05:06Z. Higher score = fewer structural red flags. This is due diligence, not investment advice or a safety guarantee.</p></header>
+<section class="panel"><h2>Alerts</h2><ul><li>No material changes versus the previous saved scan (or no previous scan exists).</li></ul></section>
+
+        <article class="card">
+          <div class="card-head">
+            <div><h2>USD Coin <span>(USDC)</span></h2>
+            <code>EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v</code></div>
+            <div class="score elevated"><strong>45</strong><small>/100</small>
+            <span>elevated structural risk</span></div>
+          </div>
+          <div class="metrics">
+            <div><span>Price</span><strong>$1.0009</strong></div>
+            <div><span>Liquidity</span><strong>$301.46M</strong></div>
+            <div><span>FDV</span><strong>$8.19B</strong></div>
+            <div><span>24h volume</span><strong>$547.31M</strong></div>
+            <div><span>Mint authority</span><strong>BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG</strong></div>
+            <div><span>Freeze authority</span><strong>7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar</strong></div>
+          </div>
+          <h3>Why points were deducted</h3><ul class="deductions"><li><strong>−30</strong> Mint authority is still live<span>Solana RPC reports mintAuthority BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG; supply can be inflated.</span></li><li><strong>−20</strong> Freeze authority is still live<span>Solana RPC reports freezeAuthority 7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar; holder accounts can be frozen.</span></li><li><strong>−5</strong> Pool reserve fields look inconsistent<span>Shown pool reserves are inconsistent with the token total reserve; treat pool-level reserve as unreliable.</span></li></ul>
+          <h3>Top pools by 24h volume</h3>
+          <div class="table-wrap"><table><thead><tr><th>Pool</th><th>DEX</th><th>Reserve</th><th>24h volume</th><th>24h</th></tr></thead>
+          <tbody><tr><td>SOL / USDC</td><td>orca</td><td>$14.33M</td><td>$60.65M</td><td>+0.03%</td></tr><tr><td>ACR / USDC</td><td>raydium-clmm</td><td>$2.75B</td><td>$3.14M</td><td>+0.08%</td></tr><tr><td>MONERO / USDC</td><td>raydium-clmm</td><td>$812.80M</td><td>$2.37M</td><td>+0.35%</td></tr><tr><td>STELLAR / USDC</td><td>raydium-clmm</td><td>$1.21B</td><td>$2.12M</td><td>-0.50%</td></tr><tr><td>MONERO / USDC</td><td>raydium-clmm</td><td>$802.24M</td><td>$1.95M</td><td>-0.19%</td></tr></tbody></table></div>
+          <h3>Next checks</h3><ul><li>Identify who controls the live authority and whether that control is expected for this issuer.</li></ul>
+          
+          <details><summary>Sources for every figure</summary><ul><li>CoinGecko Analyst API (pro-api.coingecko.com) /onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v</li><li>CoinGecko Analyst API (pro-api.coingecko.com) /onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/pools</li><li>CoinGecko Analyst API (pro-api.coingecko.com) /coins/markets</li><li>Solana JSON-RPC getAccountInfo/getTokenSupply via api.mainnet-beta.solana.com</li></ul></details>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div><h2>Jupiter <span>(JUP)</span></h2>
+            <code>JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN</code></div>
+            <div class="score good"><strong>80</strong><small>/100</small>
+            <span>lower structural risk</span></div>
+          </div>
+          <div class="metrics">
+            <div><span>Price</span><strong>$0.213859</strong></div>
+            <div><span>Liquidity</span><strong>$3.07M</strong></div>
+            <div><span>FDV</span><strong>$1.47B</strong></div>
+            <div><span>24h volume</span><strong>$6.37M</strong></div>
+            <div><span>Mint authority</span><strong>revoked</strong></div>
+            <div><span>Freeze authority</span><strong>revoked</strong></div>
+          </div>
+          <h3>Why points were deducted</h3><ul class="deductions"><li><strong>−15</strong> Liquidity is under 0.5% of FDV<span>Liquidity/FDV is 0.21%; exits can move price sharply.</span></li><li><strong>−5</strong> Market cap is under 60% of FDV<span>Market cap/FDV is 48%.</span></li></ul>
+          <h3>Top pools by 24h volume</h3>
+          <div class="table-wrap"><table><thead><tr><th>Pool</th><th>DEX</th><th>Reserve</th><th>24h volume</th><th>24h</th></tr></thead>
+          <tbody><tr><td>JUP / SOL</td><td>orca</td><td>$426,411</td><td>$2.37M</td><td>+10.50%</td></tr><tr><td>JUP / SOL</td><td>meteora</td><td>$1.45M</td><td>$1.82M</td><td>+10.66%</td></tr><tr><td>JUP / USDC</td><td>zerofi</td><td>$67,826</td><td>$961,695</td><td>+10.25%</td></tr><tr><td>JUP / USDC</td><td>meteora</td><td>$188,634</td><td>$216,331</td><td>+10.45%</td></tr><tr><td>JUP / SOL 0.05%</td><td>raydium-clmm</td><td>$46,734</td><td>$162,935</td><td>+10.38%</td></tr></tbody></table></div>
+          <h3>Next checks</h3><ul><li>Simulate the intended exit size against the deepest pool before trusting the quoted price.</li><li>Check unlock/emission schedule behind the market-cap-to-FDV gap.</li></ul>
+          
+          <details><summary>Sources for every figure</summary><ul><li>CoinGecko Analyst API (pro-api.coingecko.com) /onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN</li><li>CoinGecko Analyst API (pro-api.coingecko.com) /onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools</li><li>CoinGecko Analyst API (pro-api.coingecko.com) /coins/markets</li><li>Solana JSON-RPC getAccountInfo/getTokenSupply via api.mainnet-beta.solana.com</li></ul></details>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div><h2>Bonk <span>(Bonk)</span></h2>
+            <code>DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263</code></div>
+            <div class="score good"><strong>90</strong><small>/100</small>
+            <span>lower structural risk</span></div>
+          </div>
+          <div class="metrics">
+            <div><span>Price</span><strong>$1.90649e-06</strong></div>
+            <div><span>Liquidity</span><strong>$1.31M</strong></div>
+            <div><span>FDV</span><strong>$167.76M</strong></div>
+            <div><span>24h volume</span><strong>$614,842</strong></div>
+            <div><span>Mint authority</span><strong>revoked</strong></div>
+            <div><span>Freeze authority</span><strong>revoked</strong></div>
+          </div>
+          <h3>Why points were deducted</h3><ul class="deductions"><li><strong>−10</strong> Liquidity is under 1% of FDV<span>Liquidity/FDV is 0.78%.</span></li></ul>
+          <h3>Top pools by 24h volume</h3>
+          <div class="table-wrap"><table><thead><tr><th>Pool</th><th>DEX</th><th>Reserve</th><th>24h volume</th><th>24h</th></tr></thead>
+          <tbody><tr><td>Bonk / SOL</td><td>orca</td><td>$187,133</td><td>$215,354</td><td>+7.62%</td></tr><tr><td>Bonk / USDC</td><td>meteora</td><td>$185,871</td><td>$201,673</td><td>+8.25%</td></tr><tr><td>Bonk / USDC</td><td>zerofi</td><td>$61,274</td><td>$162,876</td><td>+7.42%</td></tr><tr><td>Bonk / SOL</td><td>meteora</td><td>$30,986</td><td>$7,283</td><td>+7.73%</td></tr><tr><td>Bonk / SOL</td><td>orca</td><td>$48,513</td><td>$6,242</td><td>+7.31%</td></tr></tbody></table></div>
+          <h3>Next checks</h3><ul><li>Simulate the intended exit size against the deepest pool before trusting the quoted price.</li></ul>
+          
+          <details><summary>Sources for every figure</summary><ul><li>CoinGecko Analyst API (pro-api.coingecko.com) /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263</li><li>CoinGecko Analyst API (pro-api.coingecko.com) /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools</li><li>CoinGecko Analyst API (pro-api.coingecko.com) /coins/markets</li><li>Solana JSON-RPC getAccountInfo/getTokenSupply via api.mainnet-beta.solana.com</li></ul></details>
+        </article>
+<footer>Data by <a href="https://www.coingecko.com/">CoinGecko</a> (including GeckoTerminal onchain data when used as fallback). Solana mint/freeze authority and supply read via JSON-RPC.</footer>
+</main></body></html>

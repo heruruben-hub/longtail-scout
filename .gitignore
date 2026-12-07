@@ -1,0 +1,6 @@
+.env
+.scout-state.json
+__pycache__/
+*.pyc
+report.html
+watchlist-report.md
