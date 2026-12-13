@@ -6,7 +6,10 @@ traceable to CoinGecko market/onchain data or a direct Solana JSON-RPC read.
 It can also monitor a watchlist, alert on material changes, scan trending
 Solana pools, and export a standalone HTML report.
 
-Built for the CoinGecko × Superteam “Long Tail” hackathon, AI Agents track.
+Built from scratch during the CoinGecko × Superteam “Long Tail” hackathon
+(from 1 Dec 2026), AI Agents track.
+
+Demo video (1:56): https://github.com/heruruben-hub/longtail-scout/releases/download/demo-v1/longtail-scout-demo.mp4
 
 ![LongTail Scout demo](docs/assets/demo.gif)
 
